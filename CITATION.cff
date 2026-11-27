@@ -1,0 +1,21 @@
+# This CITATION.cff file was generated with cffinit.
+# Visit https://bit.ly/cffinit to generate yours today!
+
+cff-version: 1.2.0
+title: Library Skills
+message: >-
+  Library Skills, AI Agents using libraries, as intended, always up to date.
+type: software
+authors:
+  - given-names: Md
+    family-names: Sulaiman
+    email: ceo@khulnasoft.com
+identifiers:
+repository-code: 'https://github.com/khulnasoft/skillpy'
+url: 'https://skillpy.khulnasoft.com'
+abstract: >-
+  Library Skills, AI Agents using libraries, as intended, always up to date.
+keywords:
+  - agents
+  - skills
+license: MIT
