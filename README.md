@@ -1,3 +1,15 @@
+# SkillPy
+
+[![npm](https://img.shields.io/npm/v/skillpy)](https://www.npmjs.com/package/skillpy)
+[![PyPI](https://img.shields.io/pypi/v/skillpy)](https://pypi.org/project/skillpy/)
+[![Python](https://img.shields.io/pypi/pyversions/skillpy)](pyproject.toml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/khulnasoft/skillpy/blob/main/LICENSE)
+[![GitHub](https://img.shields.io/github/stars/khulnasoft/skillpy?style=social)](https://github.com/khulnasoft/skillpy)
+
+**Library Skills for Agents** — scan your project dependencies and install official, always up-to-date agent skills for the libraries you use.
+
+## Installation
+
 In Python, you can install them with:
 
 ```bash
